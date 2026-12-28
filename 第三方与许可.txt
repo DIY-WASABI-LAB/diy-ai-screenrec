@@ -1,0 +1,42 @@
+录屏工作台 v2.5.7.0 · 第三方组件与许可说明
+更新日期：2026-12-25　作者：芥末（个人开发者）
+官网：https://jiemoai.work
+
+一、软件本身
+录屏工作台（界面、业务代码、文档）版权归作者所有；使用、分发与再发布请遵守作者说明。
+本说明不构成对任何第三方组件的再授权；第三方组件的版权与许可归各自权利人所有。
+
+二、运行环境与第三方组件
+- Python 3.13：PSF License。
+- Tcl/Tk：BSD 风格许可；随 Python 的运行时分发。
+- tkinterdnd2：MIT License（拖拽库）。
+- mss：MIT License（屏幕抓取）。
+- SoundCard：BSD 3-Clause License（系统声音 / 麦克风采集）。
+- NumPy：BSD 3-Clause License。
+- Pillow：MIT-CMU License。
+- PyInstaller：GPLv2-or-later，带允许构建并分发非自由程序的特别例外；仅用于打包本软件。
+- ImageIO-FFmpeg：BSD-2-Clause License（FFmpeg 的 Python 封装）。
+
+三、FFmpeg 特别说明
+本软件通过随包携带的 FFmpeg 命令行程序完成实时编码、混音、封装与字幕烧录。
+随包的 FFmpeg 二进制按 GNU General Public License v3（GPLv3）或其兼容许可分发；FFmpeg 的版权归 FFmpeg 项目及其贡献者所有。
+FFmpeg 免费软件；你可以按 GPL 条款再分发和/或修改它，但本软件不提供任何担保。
+FFmpeg 源代码与构建信息：
+- https://ffmpeg.org/download.html
+- https://github.com/imageio/imageio-ffmpeg
+GPLv3 文本：https://www.gnu.org/licenses/gpl-3.0.html
+本项目使用的 FFmpeg 由 imageio-ffmpeg 随包分发；如需对应版本的源码或构建脚本，可按上述地址获取，或通过作者联系方式索取。
+
+四、AI 字幕与模型
+AI 字幕通过用户本机“模型装载器”的本机控制接口按需请求语音识别（ASR）模型，再由该模型完成转写。模型装载器及其引擎、ASR 模型、模型权重和模型许可由模型装载器/模型作者分别提供；本软件不内置、不再分发模型文件。
+使用 ASR 模型时请遵守该模型自身的许可与使用条款。
+
+五、数据与联网
+录屏画面、系统声音、麦克风音轨、成片、字幕和设置默认保存在本机；用户在“设置 → AI 字幕”或结果栏主动点击“生成字幕（AI）”时，才会通过本机回环地址上的模型装载器控制接口请求模型，并把本段麦克风音轨发送到该本机 ASR 接口。
+模型清单、加载/槽位替换、租约等信息只在本机回环控制接口与本机模型装载器之间传递；控制令牌与模型密钥不写入普通配置或日志。
+本软件不内置第三方广告 SDK。主窗口底部的图片轮播赞助栏由官网 jiemoai.work 后台配置；程序启动或重新打开主窗口时向该站读取广告配置及图片，不携带录屏、音频、字幕、设备标识或模型内容。点击当前图片或“查看详情”按钮后由系统默认浏览器打开外部链接，外部网站的数据处理适用其自身的隐私说明；广告右上角醒目红色“×”关闭按钮只关闭当前展示，不写入配置、注册表或缓存。
+
+六、联系方式
+作者：芥末（个人开发者）
+官网：https://jiemoai.work
+QQ：1057787214　邮箱：1057787214@qq.com
