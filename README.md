@@ -1,0 +1,3 @@
+# diy-ai-screenrec
+
+Initializing repository...
