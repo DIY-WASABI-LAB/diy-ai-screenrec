@@ -51,7 +51,7 @@ def main():
     if result.returncode != 0:
         sys.exit(result.returncode)
     dist = os.path.join(src, "dist", APP_NAME)
-    for doc_name in ("README.md", "使用说明.txt", "第三方与许可.txt"):
+    for doc_name in ("README.md", "使用说明.txt", "第三方与许可.txt", "LICENSE.txt"):
         doc_src = os.path.join(src, doc_name)
         if os.path.isfile(doc_src):
             shutil.copy2(doc_src, os.path.join(dist, doc_name))
